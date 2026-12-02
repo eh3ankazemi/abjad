@@ -34,11 +34,24 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: `${SITE_URL}/`,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}/favicon-512x512.png`,
+        width: 512,
+        height: 512,
+      },
+    },
+    {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
       name: SITE_NAME,
       inLanguage: 'fa-IR',
+      publisher: { '@id': `${SITE_URL}/#organization` },
     },
     {
       '@type': 'WebApplication',
@@ -48,6 +61,7 @@ const jsonLd = {
       applicationCategory: 'UtilitiesApplication',
       operatingSystem: 'Any',
       inLanguage: 'fa-IR',
+      publisher: { '@id': `${SITE_URL}/#organization` },
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'IRR' },
     },
     {
