@@ -53,13 +53,11 @@ const AppPage = () => (
         {STORES.map((s) => (
           <a
             key={s.key}
-            className={s.key === 'myket' ? 'store disable' : 'store'}
-            href={s.key === 'myket' ? '#' : s.href}
-            {...(s.key === 'myket'
-              ? {}
-              : s.external
-                ? { target: '_blank', rel: 'noopener noreferrer' }
-                : { download: true })}
+            className="store"
+            href={s.href}
+            {...(s.external
+              ? { target: '_blank', rel: 'noopener noreferrer' }
+              : { download: true })}
           >
             <span className="store-icon" aria-hidden>
               {s.icon}
