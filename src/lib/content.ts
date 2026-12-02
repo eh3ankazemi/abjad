@@ -2,7 +2,7 @@ export const SITE_NAME = 'محاسبه‌گر ابجد'
 
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  'https://abjad-calculator-sooty.vercel.app'
+  'https://abjad.ehsan-kazemi.ir'
 ).replace(/\/+$/, '')
 
 export const SEO_TITLE =

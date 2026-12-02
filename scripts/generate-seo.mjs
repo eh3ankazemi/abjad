@@ -5,7 +5,7 @@ nextEnv.loadEnvConfig(process.cwd())
 
 const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  'https://abjad-calculator-sooty.vercel.app'
+  'https://abjad.ehsan-kazemi.ir'
 ).replace(/\/+$/, '')
 
 writeFileSync(
